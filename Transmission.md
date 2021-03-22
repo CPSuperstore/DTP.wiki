@@ -11,3 +11,5 @@ In _Chuck_ mode, the client simply broadcasts the data and moves on. The client 
 ### Safe Mode
 In _Safe_ mode, the client waits for a response. If the response is not received within a reasonable amount of time (a few seconds), the transmission is considered failed, and the message is queued to be resent at a later time.
 
+## Message Rejection
+If the server receives a message with the exact same UNIX timestamp from a device with the same device ID, reject the message but send the response still.
