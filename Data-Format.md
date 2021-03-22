@@ -19,4 +19,6 @@ If we wanted to send our data from the example above, and we had a device ID of 
 1234|1616378987.256|1.5,2.3,21,-9.2\n50.2,3,2.8,9
 ```
 
+**NOTE**: The UNIX timestamp is the timestamp the message was encapsulated. If the message is queued to be resent, the original UNIX timestamp will be used
+
 The data can now be compressed and broadcast
